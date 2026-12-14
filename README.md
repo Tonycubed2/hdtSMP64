@@ -69,3 +69,14 @@ See [wiki](https://github.com/DaymareOn/hdtSMP64/wiki/6-%E2%80%90-How-to-compile
 - aers - fixes and improvements
 - ousnius - some fixes, and "consulting"
 - karonar1 - bug fixes (the real work), I'm just building it
+
+<!-- gpl-notice -->
+## License and copyright
+
+HDT-SMP (tonycubed2 fork) is a fork of hdtSMP64 by Karonar1, from aers, from the original code by hydrogensaysHDT (GPL-3.0); the original code is Copyright (C) its authors, changes Copyright (C) 2026 tonycubed2.
+
+HDT-SMP (tonycubed2 fork) is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+It is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details: `LICENSE` in this repository, or https://www.gnu.org/licenses/gpl-3.0.html.
+
+It is built with CommonLibSSE NG, which is licensed under GPL-3.0-or-later WITH the Modding Exception AND the GPL-3.0 Linking Exception (with Corresponding Source), so the plugin is distributed under GPL-3.0. Its complete source code is this repository: https://github.com/Tonycubed2/hdtSMP64
